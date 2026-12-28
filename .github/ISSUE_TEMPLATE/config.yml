@@ -6,3 +6,12 @@ contact_links:
   - name: Как написать задачу · How to write an issue · 如何提交问题
     url: https://github.com/intptrr/stlouise-ordermgmt-issues#readme
     about: Руководство и шаблоны · Guidance and templates · 指南和模板
+  - name: Онлайн-форма без GitHub
+    url: https://tally.so/r/QodMj1
+    about: Сообщить об ошибке или предложить улучшение без учётной записи GitHub
+  - name: Online form without GitHub
+    url: https://tally.so/r/M1LDG8
+    about: Report a bug or suggest an improvement without a GitHub account
+  - name: 无需 GitHub 的在线表单
+    url: https://tally.so/r/e5LDyQ
+    about: 无需 GitHub 账户即可报告问题或提出改进建议

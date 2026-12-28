@@ -11,10 +11,11 @@ You don't need a GitHub account: [all issues](https://github.com/intptrr/stlouis
 
 ## How to report a bug or request a feature
 
-1. Check whether [the issue already exists](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue). If it does, send the administrator its number along with your details.
-2. Copy the matching [template](#templates) and fill it in.
-3. Send it to the portal administrator or to your contact at the lab, the way you usually reach them (e-mail, messenger). Attach screenshots to the message.
-4. The administrator files the issue and sends you its link, where you can follow its progress. If you have more details later, send them to the administrator the same way.
+1. Check whether [the issue already exists](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue). If it does, include its number in your report along with your details.
+2. Fill in the [online form](https://tally.so/r/M1LDG8) ([Русский](https://tally.so/r/QodMj1), [中文](https://tally.so/r/e5LDyQ)). You don't need an account, only the administrator sees your answers, and you can attach screenshots in the form.
+3. The administrator files the issue and, if you left your contact details, sends you its link, where you can follow its progress. If you have more details later, fill in the form again and mention the issue number.
+
+If you can't use the form, copy the matching [template](#templates), fill it in and send it to the portal administrator or to your contact at the lab, the way you usually reach them (e-mail, messenger).
 
 If you have a GitHub account, you can [open the issue yourself](https://github.com/intptrr/stlouise-ordermgmt-issues/issues/new/choose) with the form in your language.
 
@@ -83,7 +84,7 @@ Critical problems are handled first. Tell the administrator about them right awa
 
 ## Templates
 
-Copy a template into your e-mail or message and fill it in. The GitHub forms ask for the same information.
+If you can't use the online form, copy a template into your e-mail or message and fill it in. The forms ask for the same information.
 
 ### Bug report template
 
@@ -142,7 +143,8 @@ If you find a way to see or change data you shouldn't have access to, to act as 
 
 ## For whoever files the issues
 
+- Reports sent through the online forms arrive by e-mail and in the Tally dashboard. Never copy the reporter's contact details into the issue.
 - Pick the form in the language of the report and copy the reporter's text into it, keeping their words where you can.
 - Remove passwords and personal details, including from screenshots, and leave out the reporter's name: the issue is public.
 - If the issue already exists, add the new details there instead of opening another one.
-- Send the reporter the link to the issue.
+- Send the reporter the link to the issue, if they left contact details.

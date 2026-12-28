@@ -47,19 +47,20 @@ When an issue has `needs info`, answer in a comment. Issues that never get the m
 
 ## Labels
 
-| Label                | Meaning                                          |
-| -------------------- | ------------------------------------------------ |
-| `bug`                | Something doesn't work as it should              |
-| `feature`            | A new feature or a change in behaviour           |
-| `needs triage`       | Not reviewed yet                                 |
-| `needs info`         | Waiting for details from the reporter            |
-| `accepted`           | Confirmed and planned                            |
-| `priority: critical` | Set during triage; see [Priorities](#priorities) |
-| `priority: high`     | Set during triage                                |
-| `priority: medium`   | Set during triage                                |
-| `priority: low`      | Set during triage                                |
-| `duplicate`          | Already reported in another issue                |
-| `wontfix`            | Won't be done; the issue explains why            |
+| Label                | Meaning                                                                                |
+| -------------------- | -------------------------------------------------------------------------------------- |
+| `bug`                | Something doesn't work as it should                                                    |
+| `feature`            | A new feature or a change in behaviour                                                 |
+| `accessibility`      | A barrier for people with disabilities, such as a control that only works with a mouse |
+| `needs triage`       | Not reviewed yet                                                                       |
+| `needs info`         | Waiting for details from the reporter                                                  |
+| `accepted`           | Confirmed and planned                                                                  |
+| `priority: critical` | Set during triage; see [Priorities](#priorities)                                       |
+| `priority: high`     | Set during triage                                                                      |
+| `priority: medium`   | Set during triage                                                                      |
+| `priority: low`      | Set during triage                                                                      |
+| `duplicate`          | Already reported in another issue                                                      |
+| `wontfix`            | Won't be done; the issue explains why                                                  |
 
 ## Priorities
 

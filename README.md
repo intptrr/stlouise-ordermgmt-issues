@@ -1,133 +1,140 @@
-# ST.LOUISE order portal: issues
+**Русский** · [English](README.en.md) · [中文](README.zh.md)
 
-This repository tracks bugs and feature requests for the ST.LOUISE lens-lab order portal (Лаборатория ST.LOUISE). It holds no code; the portal's code lives in a separate private repository.
+# Портал заказов ST.LOUISE: ошибки и предложения
 
-To report something, [open a new issue](https://github.com/intptrr/stlouise-ordermgmt-issues/issues/new/choose) and pick a form:
+Здесь собираются сообщения об ошибках и предложения по улучшению портала заказов лаборатории ST.LOUISE. Кода здесь нет: он хранится в отдельном закрытом репозитории.
 
-- **Bug report**: something in the portal doesn't work as it should.
-- **Feature request**: something new, or a change to how the portal works.
+Чтобы сообщить о проблеме, [создайте задачу](https://github.com/intptrr/stlouise-ordermgmt-issues/issues/new/choose) и выберите форму на своём языке:
 
-## Before you open an issue
+- **Сообщить об ошибке**: что-то в портале работает не так, как должно.
+- **Предложить улучшение**: новая возможность или изменение в работе портала.
 
-- **Search first.** Look through [open and closed issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue). If your problem is already there, add your details in a comment, or a 👍 reaction if you have nothing to add, instead of opening a new issue.
-- **One problem per issue.** Two bugs on the same page are still two issues, because they may be fixed at different times.
-- **Write a specific title**: what is wrong and where. "Order page: «Отправка в 1С» shows an error for order 1042" is easy to find later; "Bug in orders" isn't.
-- **Keep secrets out.** Never post passwords, login certificate files (`.cert`) or session cookies, not even part of them. Refer to orders by number and to companies by name. Don't paste personal details of patients or clients, and crop or blur them in screenshots. Exports (1C, workshop sheets) contain customer data, so attach one only when the problem is in the export itself.
-- **Security problems** don't belong here; see [Security problems](#security-problems).
+Для этого нужна учётная запись GitHub (бесплатная).
 
-## Reporting a bug
+> [!IMPORTANT]
+> Репозиторий публичный: все задачи и комментарии видны любому человеку в интернете.
 
-A good bug report lets someone else see the problem without having to ask you questions. Include:
+## Перед тем как создать задачу
 
-1. **Steps to reproduce**, starting from the login page or the menu: which account type (manager or client), which page, what you clicked or typed.
-2. **What you expected** and **what happened instead**, with the exact text of any error message.
-3. **Where and when**: the order number or company, the date and approximate time (Moscow time), the interface language and your browser.
-4. **Screenshots or a short screen recording**, especially for layout and printing problems.
-5. **How much it affects your work**: does it stop work, is there a workaround, or is it cosmetic?
+- **Сначала поищите.** Просмотрите [открытые и закрытые задачи](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue). Если проблема уже описана, не создавайте новую задачу: добавьте свои подробности в комментарий или поставьте 👍, если добавить нечего.
+- **Одна проблема — одна задача.** Две ошибки на одной странице — это две задачи: их могут исправить в разное время.
+- **Конкретный заголовок**: что не так и где. Задачу «Просмотр заявки: «Отправка в 1С» выдаёт ошибку для заявки 1042» легко найти потом, а «Ошибка в заявках» — нет.
+- **Никаких секретов и персональных данных.** Никогда не публикуйте пароли, файлы сертификатов для входа (`.cert`) и cookie сеанса, даже частично. Ссылайтесь на заявки по номеру, а на компании — по названию. Не указывайте персональные данные пациентов и клиентов, а на скриншотах обрезайте или закрывайте их. Выгрузки (1С, цех) содержат данные клиентов, поэтому прикладывайте их, только если ошибка в самой выгрузке.
+- **Об уязвимостях не пишите в задачах**: см. раздел [Безопасность](#безопасность).
 
-If the problem doesn't happen every time, report it anyway and say how often you see it.
+## Как сообщить об ошибке
 
-## Requesting a feature
+По хорошему сообщению об ошибке проблему можно увидеть, не задавая вам вопросов. Укажите:
 
-Start with the problem rather than the solution: describe what you're trying to do and what makes it hard today. Then add:
+1. **Шаги для воспроизведения**, начиная со страницы входа или с меню: тип учётной записи (менеджер или клиент), страницу, что вы нажали или ввели.
+2. **Что вы ожидали** и **что произошло на самом деле**, с точным текстом сообщения об ошибке.
+3. **Где и когда**: номер заявки или компанию, дату и примерное время по Москве, язык интерфейса и браузер.
+4. **Скриншоты или короткую запись экрана**, особенно если проблема с вёрсткой или печатью.
+5. **Насколько это мешает работе**: работа остановлена, есть обходной путь или страдает только внешний вид.
 
-- who needs it (lab managers, clients or both) and how often;
-- what you'd like to happen, with an example;
-- how you work around it now;
-- how the old portal did it, if it did.
+Если ошибка случается не каждый раз, всё равно сообщите о ней и напишите, как часто она возникает.
 
-## What happens next
+## Как предложить улучшение
 
-1. New issues get the `needs triage` label.
-2. The maintainer reviews them, confirms the bug or asks for details (`needs info`), and sets a priority.
-3. Confirmed bugs and planned features get `accepted`. A declined request is closed as `wontfix` with an explanation, and a repeat is closed as `duplicate` with a link to the original.
-4. An issue is closed once the fix or feature is live in the portal. If the problem comes back, comment on the issue.
+Начните с проблемы, а не с решения: опишите, что вы хотите сделать и что мешает сейчас. Затем добавьте:
 
-When an issue has `needs info`, answer in a comment. Issues that never get the missing details may be closed.
+- кому это нужно (менеджерам лаборатории, клиентам или всем) и как часто;
+- что должно измениться, с примером;
+- как вы справляетесь сейчас;
+- как это было в старом портале, если было.
 
-## Labels
+## Что происходит дальше
 
-| Label                | Meaning                                                                                |
-| -------------------- | -------------------------------------------------------------------------------------- |
-| `bug`                | Something doesn't work as it should                                                    |
-| `feature`            | A new feature or a change in behaviour                                                 |
-| `accessibility`      | A barrier for people with disabilities, such as a control that only works with a mouse |
-| `needs triage`       | Not reviewed yet                                                                       |
-| `needs info`         | Waiting for details from the reporter                                                  |
-| `accepted`           | Confirmed and planned                                                                  |
-| `priority: critical` | Set during triage; see [Priorities](#priorities)                                       |
-| `priority: high`     | Set during triage                                                                      |
-| `priority: medium`   | Set during triage                                                                      |
-| `priority: low`      | Set during triage                                                                      |
-| `duplicate`          | Already reported in another issue                                                      |
-| `wontfix`            | Won't be done; the issue explains why                                                  |
+1. Новые задачи получают метку `needs triage`.
+2. Сопровождающий рассматривает задачу: подтверждает ошибку или запрашивает подробности (`needs info`) и назначает приоритет.
+3. Подтверждённые ошибки и запланированные улучшения получают метку `accepted`. Отклонённое предложение закрывается с меткой `wontfix` и объяснением, а повторное — с меткой `duplicate` и ссылкой на исходную задачу.
+4. Задача закрывается, когда исправление или новая возможность уже работают в портале. Если проблема вернулась, напишите в задаче.
 
-## Priorities
+Если у задачи стоит метка `needs info`, ответьте в комментарии. Задачи, по которым так и не пришли подробности, могут быть закрыты.
 
-| Priority   | Meaning                                                    | Examples                                                                                     |
-| ---------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `critical` | Work stops for many users and there is no workaround       | Nobody can log in; orders can't be created or accepted; wrong prices in orders or 1C exports |
-| `high`     | An important function is broken; the workaround is painful | Orders can't be sent to 1C; labels print with wrong data                                     |
-| `medium`   | A noticeable problem with a reasonable workaround          | A journal filter is ignored; a report needs fixing by hand                                   |
-| `low`      | Minor or cosmetic                                          | Typos, translations, misaligned fields                                                       |
+## Метки
 
-Critical problems are handled first. For those, also tell the maintainer directly, so nobody waits for the issue to be noticed.
+| Метка                | Значение                                                                                               |
+| -------------------- | ------------------------------------------------------------------------------------------------------ |
+| `bug`                | Что-то работает не так, как должно                                                                     |
+| `feature`            | Новая возможность или изменение в работе                                                               |
+| `accessibility`      | Препятствие для людей с ограниченными возможностями, например элемент, который работает только с мышью |
+| `needs triage`       | Ещё не рассмотрено                                                                                     |
+| `needs info`         | Ждём подробностей от автора                                                                            |
+| `accepted`           | Подтверждено и запланировано                                                                           |
+| `priority: critical` | Назначается при рассмотрении, см. [Приоритеты](#приоритеты)                                            |
+| `priority: high`     | Назначается при рассмотрении                                                                           |
+| `priority: medium`   | Назначается при рассмотрении                                                                           |
+| `priority: low`      | Назначается при рассмотрении                                                                           |
+| `duplicate`          | Уже описано в другой задаче                                                                            |
+| `wontfix`            | Не будет сделано, причина указана в задаче                                                             |
 
-## Templates
+## Приоритеты
 
-The forms ask for the same information as these templates. Use them when you report outside GitHub, for example by e-mail or in a chat.
+| Приоритет  | Значение                                                 | Примеры                                                                                            |
+| ---------- | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `critical` | Работа остановлена у многих пользователей, обойти нельзя | Никто не может войти; заявки нельзя создать или принять; неверные цены в заявках или выгрузке в 1С |
+| `high`     | Важная функция не работает, обходной путь неудобен       | Заявки не отправляются в 1С; этикетки печатаются с неверными данными                               |
+| `medium`   | Заметная проблема, есть приемлемый обходной путь         | Фильтр в журнале не срабатывает; отчёт приходится исправлять вручную                               |
+| `low`      | Мелочь или внешний вид                                   | Опечатки, перевод, съехавшие поля                                                                  |
 
-### Bug report
+Критические проблемы решаются в первую очередь. О них сообщите сопровождающему и напрямую, чтобы не ждать, пока задачу заметят.
 
-```markdown
-**Title:** <page>: <what is wrong>
+## Шаблоны
 
-**What happened**
-<what you saw, with the exact text of any error message>
+Формы запрашивают те же сведения, что и эти шаблоны. Используйте шаблоны, если сообщаете не через GitHub, например по почте или в мессенджере.
 
-**Steps to reproduce**
-
-1. Log in as <manager / client>
-2. Open <page, order number>
-3. <what you clicked or typed>
-
-**What I expected**
-<what should have happened>
-
-**Details**
-
-- Page: <e.g. Журнал заявок, order 1042>
-- Account type: <manager / client>
-- When: <date and approximate time, Moscow>
-- Interface language: <Русский / English / 中文>
-- Browser and device: <e.g. Chrome 131 on Windows 11>
-- Impact: <stops work / serious, with a workaround / annoying / cosmetic>
-
-**Screenshots**
-<attach, with personal details blurred>
-```
-
-### Feature request
+### Ошибка
 
 ```markdown
-**Title:** <page>: <what you want to be able to do>
+**Заголовок:** <страница>: <что не так>
 
-**Problem**
-<what you're trying to do and what makes it hard today>
+**Что произошло**
+<что вы увидели, с точным текстом сообщения об ошибке>
 
-**What I'd like**
-<the change you have in mind, with an example>
+**Как воспроизвести**
 
-**Who needs it**
-<lab managers / clients / both>, <how often>
+1. Войти как <менеджер / клиент>
+2. Открыть <страница, номер заявки>
+3. <что вы нажали или ввели>
 
-**How I manage today**
-<your current workaround, if any>
+**Что должно было произойти**
+<ожидаемый результат>
 
-**Anything else**
-<examples, screenshots, how the old portal did it>
+**Подробности**
+
+- Страница: <например, Журнал заявок, заявка 1042>
+- Тип учётной записи: <менеджер / клиент>
+- Когда: <дата и примерное время по Москве>
+- Язык интерфейса: <Русский / English / 中文>
+- Браузер и устройство: <например, Chrome 131, Windows 11>
+- Насколько мешает: <работа остановлена / серьёзно, но есть обходной путь / неудобно / только внешний вид>
+
+**Скриншоты**
+<приложите, закрыв персональные данные>
 ```
 
-## Security problems
+### Улучшение
 
-If you find a way to see or change data you shouldn't have access to, to act as another user, or anything else that puts the portal or its data at risk, don't open an issue. Tell the maintainer ([@intptrr](https://github.com/intptrr)) directly, and don't share the details until it's fixed.
+```markdown
+**Заголовок:** <страница>: <что вы хотите делать>
+
+**Проблема**
+<что вы хотите сделать и что мешает сейчас>
+
+**Что должно измениться**
+<изменение, которое вы предлагаете, с примером>
+
+**Кому это нужно**
+<менеджерам лаборатории / клиентам / всем>, <как часто>
+
+**Как вы справляетесь сейчас**
+<обходной путь, если он есть>
+
+**Что ещё важно знать**
+<примеры, скриншоты, как это было в старом портале>
+```
+
+## Безопасность
+
+Если вы нашли способ увидеть или изменить данные, к которым у вас не должно быть доступа, действовать от имени другого пользователя или другую уязвимость, не создавайте задачу: её увидят все. Сообщите о проблеме приватно через [форму на вкладке Security](https://github.com/intptrr/stlouise-ordermgmt-issues/security/advisories/new) или напрямую сопровождающему ([@intptrr](https://github.com/intptrr)) и не рассказывайте подробности, пока уязвимость не исправлена.

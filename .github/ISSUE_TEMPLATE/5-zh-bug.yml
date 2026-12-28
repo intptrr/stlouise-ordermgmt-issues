@@ -1,0 +1,116 @@
+name: 报告问题
+description: 门户中有功能无法正常工作。
+labels: ['bug', 'needs triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先[搜索现有问题](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue)，也许已经有人报告过。标题要具体：哪里出了什么问题。详见[提交指南](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.zh.md)。
+
+        **本仓库是公开的，任何人都能看到您提交的内容。** 请勿填写密码、证书文件，或患者和客户的个人信息。提到订单时请使用订单号。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么？
+      description: 描述问题，并复制错误提示的原文。
+      placeholder: '在订单 1042 中点击“发送到 1C”后，出现“发送邮件时出错！”，订单没有发送。'
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从登录页或菜单开始写，方便别人按步骤重现。
+      placeholder: |
+        1. 以经理身份登录
+        2. 打开“订单列表”，点击订单 1042
+        3. 点击“发送到 1C”
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果是什么？
+      placeholder: '订单发送到 1C，并显示“邮件已发送！”。'
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 门户中的哪个部分？
+      options:
+        - 登录
+        - 订单列表
+        - 订单详情
+        - 新建订单
+        - 公司
+        - 用户
+        - 价目表
+        - 服务
+        - 基础资料
+        - 半成品
+        - 公告
+        - 设置
+        - 导出与打印（1C、车间单、标签）
+        - 其他或不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: account-type
+    attributes:
+      label: 账户类型
+      options:
+        - 经理（实验室）
+        - 客户（眼镜店）
+    validations:
+      required: true
+  - type: input
+    id: order
+    attributes:
+      label: 订单号或公司
+      placeholder: '订单 1042，Оптика «Пример»'
+  - type: input
+    id: when
+    attributes:
+      label: 发生时间
+      description: 日期和大致时间（莫斯科时间），便于在服务器日志中查找。
+      placeholder: '2026年12月28日 14:30 左右'
+  - type: dropdown
+    id: impact
+    attributes:
+      label: 对工作的影响有多大？
+      options:
+        - 工作无法进行，也没有替代办法
+        - 影响严重，但有替代办法
+        - 不太方便
+        - 仅影响外观（文字、排版、翻译）
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: 界面语言
+      options:
+        - Русский
+        - English
+        - 中文
+      default: 2
+  - type: input
+    id: browser
+    attributes:
+      label: 浏览器和设备
+      placeholder: 'Chrome 131，Windows 11'
+  - type: upload
+    id: screenshots
+    attributes:
+      label: 截图或录屏
+      description: 上传前请裁剪或遮挡个人信息。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前
+      options:
+        - label: 我已搜索现有问题，这不是重复问题。
+          required: true
+        - label: 内容中没有密码、证书文件或个人信息。
+          required: true

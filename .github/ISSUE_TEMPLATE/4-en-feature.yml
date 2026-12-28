@@ -5,13 +5,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Describe the problem first, then the change you have in mind. [Search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case someone has asked already; if so, add your details there instead.
+        Describe the problem first, then the change you have in mind. [Search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case someone has asked already; if so, add your details there instead. More in the [guide](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.en.md).
+
+        **This repository is public: anyone can read your issue.** Don't include personal details.
   - type: textarea
     id: problem
     attributes:
       label: What problem would this solve?
       description: What are you trying to do, and what makes it hard today?
-      placeholder: Every morning I look for accepted orders that are older than three days, and I have to open each one to see which company it is for.
+      placeholder: At the end of each month I copy orders from the journal into an Excel sheet by hand to reconcile them with accounting.
     validations:
       required: true
   - type: textarea
@@ -19,7 +21,7 @@ body:
     attributes:
       label: What would you like to happen?
       description: Describe the change, ideally with an example.
-      placeholder: Show the company name in the urgent orders list.
+      placeholder: An "Export to Excel" button in the orders journal that exports the orders matching the current filters.
     validations:
       required: true
   - type: dropdown
@@ -27,18 +29,18 @@ body:
     attributes:
       label: Where in the portal?
       options:
-        - Вход (login)
-        - Журнал заявок (orders journal)
-        - Заявка (order page)
-        - Новая заявка (new order)
-        - Компании (companies)
-        - Пользователи (users)
-        - Прейскурант (price list)
-        - Услуги (services)
-        - Справочники (catalogs)
-        - Полузаготовки (semi-finished blanks)
-        - Новости (news)
-        - Настройки (settings)
+        - Sign in
+        - Orders journal
+        - Order page
+        - New order
+        - Companies
+        - Users
+        - Price list
+        - Services
+        - Catalogs
+        - Semi-finished
+        - News
+        - Settings
         - Exports and printing (1C, workshop sheets, labels)
         - Something new or not sure
     validations:

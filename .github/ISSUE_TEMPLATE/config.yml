@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security problem
-    url: https://github.com/intptrr/stlouise-ordermgmt-issues#security-problems
-    about: Don't open an issue for security problems; contact the maintainer directly.
-  - name: How to write a good issue
-    url: https://github.com/intptrr/stlouise-ordermgmt-issues#before-you-open-an-issue
-    about: Guidance and templates for bug reports and feature requests.
+  - name: Уязвимость · Security vulnerability · 安全漏洞
+    url: https://github.com/intptrr/stlouise-ordermgmt-issues/security/advisories/new
+    about: Сообщите приватно, а не открытой задачей · Report it privately, not as an issue · 请私下报告，不要公开提交
+  - name: Как написать задачу · How to write an issue · 如何提交问题
+    url: https://github.com/intptrr/stlouise-ordermgmt-issues#readme
+    about: Руководство и шаблоны · Guidance and templates · 指南和模板

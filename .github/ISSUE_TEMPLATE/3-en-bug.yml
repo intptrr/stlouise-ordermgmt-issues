@@ -5,33 +5,33 @@ body:
   - type: markdown
     attributes:
       value: |
-        Before you start, [search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case this is already known. Give the issue a specific title: what is wrong and where.
+        Before you start, [search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case this is already known. Give the issue a specific title: what is wrong and where. More in the [guide](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.en.md).
 
-        **Never include passwords, certificate files or personal details of patients or clients.** Refer to orders by number.
+        **This repository is public: anyone can read your issue.** Never include passwords, certificate files or personal details of patients or clients. Refer to orders by number.
   - type: textarea
     id: what-happened
     attributes:
       label: What happened?
       description: Describe the problem and copy the exact text of any error message.
-      placeholder: 'After clicking «Отправка в 1С» on order 1042, the message "Произошла ошибка при отправке письма!" appears and the order is not sent.'
+      placeholder: 'After clicking "Send to 1C" on order 1042, the message "Error sending the email!" appears and the order is not sent.'
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Start from the login page or the menu, so that someone else can follow along.
+      description: Start from the sign-in page or the menu, so that someone else can follow along.
       placeholder: |
-        1. Log in as a manager
-        2. Open Журнал заявок and click order 1042
-        3. Click «Отправка в 1С»
+        1. Sign in as a manager
+        2. Open Orders journal and click order 1042
+        3. Click "Send to 1C"
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
       label: What did you expect to happen?
-      placeholder: 'The order is sent to 1C and the message "Письмо отправлено!" appears.'
+      placeholder: 'The order is sent to 1C and the message "Email sent!" appears.'
     validations:
       required: true
   - type: dropdown
@@ -39,18 +39,18 @@ body:
     attributes:
       label: Where in the portal?
       options:
-        - Вход (login)
-        - Журнал заявок (orders journal)
-        - Заявка (order page)
-        - Новая заявка (new order)
-        - Компании (companies)
-        - Пользователи (users)
-        - Прейскурант (price list)
-        - Услуги (services)
-        - Справочники (catalogs)
-        - Полузаготовки (semi-finished blanks)
-        - Новости (news)
-        - Настройки (settings)
+        - Sign in
+        - Orders journal
+        - Order page
+        - New order
+        - Companies
+        - Users
+        - Price list
+        - Services
+        - Catalogs
+        - Semi-finished
+        - News
+        - Settings
         - Exports and printing (1C, workshop sheets, labels)
         - Other or not sure
     validations:
@@ -68,7 +68,7 @@ body:
     id: order
     attributes:
       label: Order number or company
-      placeholder: 'Order 1042, Оптика «Взгляд»'
+      placeholder: 'Order 1042, Оптика «Пример»'
   - type: input
     id: when
     attributes:
@@ -94,12 +94,12 @@ body:
         - Русский
         - English
         - 中文
-      default: 0
+      default: 1
   - type: input
     id: browser
     attributes:
       label: Browser and device
-      placeholder: Chrome 131 on Windows 11
+      placeholder: 'Chrome 131, Windows 11'
   - type: upload
     id: screenshots
     attributes:

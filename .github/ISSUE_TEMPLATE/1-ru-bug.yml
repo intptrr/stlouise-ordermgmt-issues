@@ -1,0 +1,116 @@
+name: Сообщить об ошибке
+description: Что-то в портале работает не так, как должно.
+labels: ['bug', 'needs triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Перед отправкой [поищите среди существующих задач](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue): возможно, об этой ошибке уже сообщили. Назовите задачу конкретно: что не так и где. Подробнее — в [руководстве](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.md).
+
+        **Репозиторий публичный: задачу сможет прочитать кто угодно.** Не указывайте пароли, файлы сертификатов и персональные данные пациентов и клиентов. Ссылайтесь на заявки по номеру.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Что произошло?
+      description: Опишите проблему и скопируйте точный текст сообщения об ошибке, если оно было.
+      placeholder: 'После нажатия «Отправка в 1С» в заявке 1042 появляется сообщение «Произошла ошибка при отправке письма!», и заявка не отправляется.'
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести
+      description: Начните со страницы входа или с меню, чтобы другой человек мог повторить ваши действия.
+      placeholder: |
+        1. Войти как менеджер
+        2. Открыть «Журнал заявок» и выбрать заявку 1042
+        3. Нажать «Отправка в 1С»
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что должно было произойти?
+      placeholder: 'Заявка отправляется в 1С, появляется сообщение «Письмо отправлено!».'
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Раздел портала
+      options:
+        - Вход в систему
+        - Журнал заявок
+        - Просмотр заявки
+        - Новая заявка
+        - Компании
+        - Пользователи
+        - Прейскурант
+        - Услуги
+        - Справочники
+        - Полузаготовки
+        - Новости
+        - Настройки
+        - Выгрузки и печать (1С, цех, этикетки)
+        - Другое или не знаю
+    validations:
+      required: true
+  - type: dropdown
+    id: account-type
+    attributes:
+      label: Тип учётной записи
+      options:
+        - Менеджер (лаборатория)
+        - Клиент (оптика)
+    validations:
+      required: true
+  - type: input
+    id: order
+    attributes:
+      label: Номер заявки или компания
+      placeholder: 'Заявка 1042, Оптика «Пример»'
+  - type: input
+    id: when
+    attributes:
+      label: Когда это произошло?
+      description: Дата и примерное время по Москве, чтобы найти запись в журналах сервера.
+      placeholder: '28.12.2026, около 14:30'
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Насколько это мешает работе?
+      options:
+        - Работа остановлена, обойти нельзя
+        - Серьёзно, но есть обходной путь
+        - Неудобно
+        - Только внешний вид (текст, вёрстка, перевод)
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Язык интерфейса
+      options:
+        - Русский
+        - English
+        - 中文
+      default: 0
+  - type: input
+    id: browser
+    attributes:
+      label: Браузер и устройство
+      placeholder: 'Chrome 131, Windows 11'
+  - type: upload
+    id: screenshots
+    attributes:
+      label: Скриншоты или запись экрана
+      description: Перед загрузкой обрежьте или закройте персональные данные.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: Среди существующих задач такой ошибки ещё нет.
+          required: true
+        - label: В задаче нет паролей, файлов сертификатов и персональных данных.
+          required: true

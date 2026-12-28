@@ -1,0 +1,84 @@
+name: Предложить улучшение
+description: Новая возможность или изменение в работе портала.
+labels: ['feature', 'needs triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Сначала опишите проблему, а затем — какое изменение вы предлагаете. [Поищите среди существующих задач](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue): возможно, об этом уже просили — тогда добавьте свои подробности туда. Подробнее — в [руководстве](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.md).
+
+        **Репозиторий публичный: задачу сможет прочитать кто угодно.** Не указывайте персональные данные.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую проблему это решит?
+      description: Что вы хотите сделать и что мешает сейчас?
+      placeholder: В конце месяца я вручную переписываю заявки из журнала в таблицу Excel, чтобы сверить их с бухгалтерией.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Что должно измениться?
+      description: Опишите изменение, лучше с примером.
+      placeholder: Кнопка «Выгрузить в Excel» в журнале заявок, которая выгружает заявки с текущими фильтрами.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Раздел портала
+      options:
+        - Вход в систему
+        - Журнал заявок
+        - Просмотр заявки
+        - Новая заявка
+        - Компании
+        - Пользователи
+        - Прейскурант
+        - Услуги
+        - Справочники
+        - Полузаготовки
+        - Новости
+        - Настройки
+        - Выгрузки и печать (1С, цех, этикетки)
+        - Новый раздел или не знаю
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Кому это нужно?
+      multiple: true
+      options:
+        - Менеджерам лаборатории
+        - Клиентам (оптикам)
+    validations:
+      required: true
+  - type: dropdown
+    id: importance
+    attributes:
+      label: Насколько это важно?
+      options:
+        - Нужно для ежедневной работы
+        - Сэкономит много времени
+        - Было бы удобно
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Как вы справляетесь сейчас?
+      description: Обходной путь, если он есть.
+  - type: textarea
+    id: context
+    attributes:
+      label: Что ещё важно знать?
+      description: Примеры, скриншоты, наброски или как это было в старом портале.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Перед отправкой
+      options:
+        - label: Среди существующих задач такого предложения ещё нет.
+          required: true

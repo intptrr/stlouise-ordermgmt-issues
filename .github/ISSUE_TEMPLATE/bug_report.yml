@@ -1,0 +1,116 @@
+name: Bug report
+description: Something in the portal doesn't work as it should.
+labels: ['bug', 'needs triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you start, [search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case this is already known. Give the issue a specific title: what is wrong and where.
+
+        **Never include passwords, certificate files or personal details of patients or clients.** Refer to orders by number.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and copy the exact text of any error message.
+      placeholder: 'After clicking «Отправка в 1С» on order 1042, the message "Произошла ошибка при отправке письма!" appears and the order is not sent.'
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from the login page or the menu, so that someone else can follow along.
+      placeholder: |
+        1. Log in as a manager
+        2. Open Журнал заявок and click order 1042
+        3. Click «Отправка в 1С»
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: 'The order is sent to 1C and the message "Письмо отправлено!" appears.'
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the portal?
+      options:
+        - Вход (login)
+        - Журнал заявок (orders journal)
+        - Заявка (order page)
+        - Новая заявка (new order)
+        - Компании (companies)
+        - Пользователи (users)
+        - Прейскурант (price list)
+        - Услуги (services)
+        - Справочники (catalogs)
+        - Полузаготовки (semi-finished blanks)
+        - Новости (news)
+        - Настройки (settings)
+        - Exports and printing (1C, workshop sheets, labels)
+        - Other or not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: account-type
+    attributes:
+      label: Account type
+      options:
+        - Manager (lab)
+        - Client (optician)
+    validations:
+      required: true
+  - type: input
+    id: order
+    attributes:
+      label: Order number or company
+      placeholder: 'Order 1042, Оптика «Взгляд»'
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date and approximate time (Moscow), so that it can be found in the server logs.
+      placeholder: '28.12.2026, around 14:30'
+  - type: dropdown
+    id: impact
+    attributes:
+      label: How much does it affect your work?
+      options:
+        - It stops my work and there is no workaround
+        - It's serious, but there is a workaround
+        - It's annoying
+        - It's cosmetic (text, layout, translation)
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Interface language
+      options:
+        - Русский
+        - English
+        - 中文
+      default: 0
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 131 on Windows 11
+  - type: upload
+    id: screenshots
+    attributes:
+      label: Screenshots or a screen recording
+      description: Crop or blur personal details first.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues and this isn't a duplicate.
+          required: true
+        - label: The report contains no passwords, certificate files or personal details.
+          required: true

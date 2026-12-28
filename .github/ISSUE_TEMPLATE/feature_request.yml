@@ -1,0 +1,82 @@
+name: Feature request
+description: Something new, or a change to how the portal works.
+labels: ['feature', 'needs triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first, then the change you have in mind. [Search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case someone has asked already; if so, add your details there instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: What are you trying to do, and what makes it hard today?
+      placeholder: Every morning I look for accepted orders that are older than three days, and I have to open each one to see which company it is for.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+      description: Describe the change, ideally with an example.
+      placeholder: Show the company name in the urgent orders list.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the portal?
+      options:
+        - Вход (login)
+        - Журнал заявок (orders journal)
+        - Заявка (order page)
+        - Новая заявка (new order)
+        - Компании (companies)
+        - Пользователи (users)
+        - Прейскурант (price list)
+        - Услуги (services)
+        - Справочники (catalogs)
+        - Полузаготовки (semi-finished blanks)
+        - Новости (news)
+        - Настройки (settings)
+        - Exports and printing (1C, workshop sheets, labels)
+        - Something new or not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who needs it?
+      multiple: true
+      options:
+        - Lab managers
+        - Clients (opticians)
+    validations:
+      required: true
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is it?
+      options:
+        - Needed for daily work
+        - Saves a lot of time
+        - Nice to have
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you manage today?
+      description: Your current workaround, if there is one.
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Examples, screenshots, mock-ups, or how the old portal did it.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues and this hasn't been requested yet.
+          required: true

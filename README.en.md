@@ -2,29 +2,32 @@
 
 # ST.LOUISE order portal: bugs and feature requests
 
-This repository collects bug reports and feature requests for the ST.LOUISE lab's order portal. It holds no code; the code lives in a separate private repository.
+This repository tracks bugs and feature requests for the ST.LOUISE lab's order portal. It holds no code; the code lives in a separate private repository.
 
-To report something, [open a new issue](https://github.com/intptrr/stlouise-ordermgmt-issues/issues/new/choose) and pick a form in your language:
-
-- **Bug report**: something in the portal doesn't work as it should.
-- **Feature request**: something new, or a change to how the portal works.
-
-You need a (free) GitHub account to open an issue.
+You don't need a GitHub account: [all issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) can be read without signing in.
 
 > [!IMPORTANT]
 > This repository is public: everyone on the internet can read its issues and comments.
 
-## Before you open an issue
+## How to report a bug or request a feature
 
-- **Search first.** Look through [open and closed issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue). If your problem is already there, don't open a new issue: add your details in a comment, or a 👍 reaction if you have nothing to add.
-- **One problem per issue.** Two bugs on the same page are still two issues, because they may be fixed at different times.
-- **Write a specific title**: what is wrong and where. "Order page: Send to 1C shows an error for order 1042" is easy to find later; "Bug in orders" isn't.
-- **Keep secrets and personal details out.** Never post passwords, login certificate files (`.cert`) or session cookies, not even part of them. Refer to orders by number and to companies by name. Don't post personal details of patients or clients, and crop or blur them in screenshots. Exports (1C, workshop sheets) contain customer data, so attach one only when the problem is in the export itself.
-- **Security problems** don't belong in issues; see [Security](#security).
+1. Check whether [the issue already exists](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue). If it does, send the administrator its number along with your details.
+2. Copy the matching [template](#templates) and fill it in.
+3. Send it to the portal administrator or to your contact at the lab, the way you usually reach them (e-mail, messenger). Attach screenshots to the message.
+4. The administrator files the issue and sends you its link, where you can follow its progress. If you have more details later, send them to the administrator the same way.
 
-## Reporting a bug
+If you have a GitHub account, you can [open the issue yourself](https://github.com/intptrr/stlouise-ordermgmt-issues/issues/new/choose) with the form in your language.
 
-A good bug report lets someone else see the problem without having to ask you questions. Include:
+## What a good report needs
+
+- **One problem per report.** Two bugs on the same page are still two issues, because they may be fixed at different times.
+- **A specific subject**: what is wrong and where. "Order page: Send to 1C shows an error for order 1042" is easy to find later; "Bug in orders" isn't.
+- **No passwords or personal details.** Never send anyone your password or your login certificate file (`.cert`); nobody needs them to look into a problem. Refer to orders by number and to companies by name. Leave out personal details of patients and clients, and crop or blur them in screenshots, because your report becomes a public issue. Exports (1C, workshop sheets) contain customer data, so attach one only when the problem is in the export itself.
+- **Security problems are reported in person only**; see [Security](#security).
+
+### Bugs
+
+A good bug report lets someone see the problem without having to ask you questions. Include:
 
 1. **Steps to reproduce**, starting from the sign-in page or the menu: which account type (manager or client), which page, what you clicked or typed.
 2. **What you expected** and **what happened instead**, with the exact text of any error message.
@@ -34,7 +37,7 @@ A good bug report lets someone else see the problem without having to ask you qu
 
 If the problem doesn't happen every time, report it anyway and say how often you see it.
 
-## Requesting a feature
+### Feature requests
 
 Start with the problem rather than the solution: describe what you're trying to do and what makes it hard today. Then add:
 
@@ -46,11 +49,9 @@ Start with the problem rather than the solution: describe what you're trying to 
 ## What happens next
 
 1. New issues get the `needs triage` label.
-2. The maintainer reviews them, confirms the bug or asks for details (`needs info`), and sets a priority.
+2. The issue is reviewed: the bug is confirmed or more details are needed (the issue gets `needs info` and the administrator contacts you), and a priority is set.
 3. Confirmed bugs and planned features get `accepted`. A declined request is closed as `wontfix` with an explanation, and a repeat is closed as `duplicate` with a link to the original.
-4. An issue is closed once the fix or feature is live in the portal. If the problem comes back, comment on the issue.
-
-When an issue has `needs info`, answer in a comment. Issues that never get the missing details may be closed.
+4. An issue is closed once the fix or feature is live in the portal. If the problem comes back, send the administrator the issue number.
 
 ## Labels
 
@@ -78,16 +79,16 @@ When an issue has `needs info`, answer in a comment. Issues that never get the m
 | `medium`   | A noticeable problem with a reasonable workaround          | A journal filter is ignored; a report needs fixing by hand                                    |
 | `low`      | Minor or cosmetic                                          | Typos, translations, misaligned fields                                                        |
 
-Critical problems are handled first. For those, also tell the maintainer directly, so nobody waits for the issue to be noticed.
+Critical problems are handled first. Tell the administrator about them right away, for example by phone, not only by e-mail.
 
 ## Templates
 
-The forms ask for the same information as these templates. Use them when you report outside GitHub, for example by e-mail or in a chat.
+Copy a template into your e-mail or message and fill it in. The GitHub forms ask for the same information.
 
-### Bug report
+### Bug report template
 
 ```markdown
-**Title:** <page>: <what is wrong>
+**Subject:** <page>: <what is wrong>
 
 **What happened**
 <what you saw, with the exact text of any error message>
@@ -114,10 +115,10 @@ The forms ask for the same information as these templates. Use them when you rep
 <attach, with personal details blurred>
 ```
 
-### Feature request
+### Feature request template
 
 ```markdown
-**Title:** <page>: <what you want to be able to do>
+**Subject:** <page>: <what you want to be able to do>
 
 **Problem**
 <what you're trying to do and what makes it hard today>
@@ -137,4 +138,11 @@ The forms ask for the same information as these templates. Use them when you rep
 
 ## Security
 
-If you find a way to see or change data you shouldn't have access to, to act as another user, or any other vulnerability, don't open an issue: everyone would see it. Report it privately through the [form on the Security tab](https://github.com/intptrr/stlouise-ordermgmt-issues/security/advisories/new) or directly to the maintainer ([@intptrr](https://github.com/intptrr)), and don't share the details until it's fixed.
+If you find a way to see or change data you shouldn't have access to, to act as another user, or any other vulnerability, tell only the portal administrator, in person, and don't share the details with anyone else until it's fixed. Don't post it in an issue: everyone would see it. GitHub users can report it privately through the [form on the Security tab](https://github.com/intptrr/stlouise-ordermgmt-issues/security/advisories/new).
+
+## For whoever files the issues
+
+- Pick the form in the language of the report and copy the reporter's text into it, keeping their words where you can.
+- Remove passwords and personal details, including from screenshots, and leave out the reporter's name: the issue is public.
+- If the issue already exists, add the new details there instead of opening another one.
+- Send the reporter the link to the issue.

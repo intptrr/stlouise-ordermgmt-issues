@@ -7,7 +7,7 @@ body:
       value: |
         Describe the problem first, then the change you have in mind. [Search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case someone has asked already; if so, add your details there instead. More in the [guide](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.en.md).
 
-        **This repository is public: anyone can read your issue.** Don't include personal details.
+        **This repository is public: anyone can read your issue.** Don't include personal details. If you're filing someone else's request, leave out their name.
   - type: textarea
     id: problem
     attributes:

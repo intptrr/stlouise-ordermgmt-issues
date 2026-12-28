@@ -7,7 +7,7 @@ body:
       value: |
         提交前请先[搜索现有问题](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue)，也许已经有人报告过。标题要具体：哪里出了什么问题。详见[提交指南](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.zh.md)。
 
-        **本仓库是公开的，任何人都能看到您提交的内容。** 请勿填写密码、证书文件，或患者和客户的个人信息。提到订单时请使用订单号。
+        **本仓库是公开的，任何人都能看到您提交的内容。** 请勿填写密码、证书文件，或患者和客户的个人信息。提到订单时请使用订单号。如果您代他人提交，请不要写对方的姓名。
   - type: textarea
     id: what-happened
     attributes:

@@ -7,7 +7,7 @@ body:
       value: |
         Before you start, [search the existing issues](https://github.com/intptrr/stlouise-ordermgmt-issues/issues?q=is%3Aissue) in case this is already known. Give the issue a specific title: what is wrong and where. More in the [guide](https://github.com/intptrr/stlouise-ordermgmt-issues/blob/main/README.en.md).
 
-        **This repository is public: anyone can read your issue.** Never include passwords, certificate files or personal details of patients or clients. Refer to orders by number.
+        **This repository is public: anyone can read your issue.** Never include passwords, certificate files or personal details of patients or clients. Refer to orders by number. If you're filing someone else's report, leave out their name.
   - type: textarea
     id: what-happened
     attributes:
